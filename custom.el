@@ -7,7 +7,8 @@
    '("b7a09eb77a1e9b98cafba8ef1bd58871f91958538f6671b22976ea38c2580755" default))
  '(magit-todos-insert-after '(bottom) nil nil "Changed by setter of obsolete option `magit-todos-insert-at'")
  '(org-agenda-files
-   '("/home/akkerman/org/projects.org" "/home/akkerman/org/todo.org"
+   '("~/org/slip-box/20261013092517-auto_overname_stappenplan.org"
+     "/home/akkerman/org/projects.org" "/home/akkerman/org/todo.org"
      "/home/akkerman/org/slip-box/20230313090519-verbouwing_2023.org"
      "/home/akkerman/org/slip-box/running.org"
      "/home/akkerman/org/feestdagen.org" "/home/akkerman/org/tickler.org"))
